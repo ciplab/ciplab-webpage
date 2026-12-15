@@ -1,5 +1,15 @@
 [
     {
+        "title": "SceneAdapt: Scene-aware Adaptation of Human Motion Diffusion",
+        "authors": ["Jungbin Cho*", "Minsu Kim*", "Jisoo Kim", "Ce Zheng", "László A. Jeni", "Ming-Hsuan Yang", "Youngjae Yu4", "Seon Joo Kim"],
+        "venue": "3DV",
+        "year": 2027,
+        "thumbnail": "https://raw.githubusercontent.com/ciplab/ciplab-webpage/refs/heads/main/data/pub_thumbnail/2026/3dv_minsu.png",
+        "topic": ["3D Computer Vision", "Human Motion Generation", "Human Scene Interaction"],
+        "category": "conference",
+        "link": "https://sceneadapt.github.io/"
+    },
+    {
         "title": "RelationVGGT : Visual Geometry Transformers for 3D Spatial Relation Segmentation",
         "authors": ["Minsu Kim", "Jaesung Choe", "Jiwoo Lee", "Yu-Chiang Frank Wang", "Seon Joo Kim"],
         "venue": "NeurIPS",
