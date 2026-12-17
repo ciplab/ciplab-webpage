@@ -1,7 +1,7 @@
 [
     {
         "title": "SceneAdapt: Scene-aware Adaptation of Human Motion Diffusion",
-        "authors": ["Jungbin Cho*", "Minsu Kim*", "Jisoo Kim", "Ce Zheng", "László A. Jeni", "Ming-Hsuan Yang", "Youngjae Yu4", "Seon Joo Kim"],
+        "authors": ["Jungbin Cho*", "Minsu Kim*", "Jisoo Kim", "Ce Zheng", "László A. Jeni", "Ming-Hsuan Yang", "Youngjae Yu", "Seon Joo Kim"],
         "venue": "3DV",
         "year": 2027,
         "thumbnail": "https://raw.githubusercontent.com/ciplab/ciplab-webpage/refs/heads/main/data/pub_thumbnail/2026/3dv_minsu.png",
